@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farhan Luqmanul Hakim - Portofolio Web Interaktif | Agroteknologi & GIS Specialist</title>
+  <meta name="description" content="Portofolio Web Interaktif Farhan Luqmanul Hakim - Lulusan Agroteknologi Universitas Padjadjaran (IPK 3.84), Spesialis GIS, Pemodelan Hidrologi (SWAT+), Agritech & Project Management.">
+  <meta name="keywords" content="Farhan Luqmanul Hakim, Agroteknologi UNPAD, GIS Analyst, SWAT+ Hydrology, Precision Agriculture, Pupuk Kujang, Kementerian Pertanian">
+  <meta name="author" content="Farhan Luqmanul Hakim">
+
+  <!-- OpenGraph Meta Tags -->
+  <meta property="og:title" content="Farhan Luqmanul Hakim - Portofolio Web Interaktif">
+  <meta property="og:description" content="Agroteknologi UNPAD (IPK 3.84) | GIS & Remote Sensing | Pemodelan Hidrologi SWAT+ | Agritech & Leadership">
+  <meta property="og:image" content="assets/pages/page_1.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Animated Mesh Glow -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-badge">FL</div>
+        <span>Farhan Luqman</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#certificates">Sertifikat</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" title="Ubah Mode Tema">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <button class="btn btn-primary" onclick="openPdfModal(1)">
+          <i class="fa-solid fa-file-pdf"></i> PDF Viewer
+        </button>
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-graduation-cap"></i> Agroteknologi UNPAD • IPK 3.84 / 4.00
+        </div>
+
+        <h1 class="hero-title">
+          Halo, Saya <br><span class="highlight">Farhan Luqmanul Hakim</span>
+        </h1>
+
+        <div class="typing-text-container">
+          <i class="fa-solid fa-terminal"></i>
+          <span id="typing-text"></span>
+          <span class="typing-cursor"></span>
+        </div>
+
+        <p class="hero-description">
+          Memiliki semangat kuat dalam mendorong keberlanjutan pertanian dan pengelolaan lingkungan berbasis data presisi. Spesialis dalam **GIS & Remote Sensing**, **Pemodelan Hidrologi SWAT+**, **Machine Learning OBIA**, serta **Manajemen Proyek Agritech**.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-layer-group"></i> Lihat Proyek Interaktif
+          </a>
+          <button class="btn btn-secondary" onclick="openPdfModal(1)">
+            <i class="fa-solid fa-book-open"></i> Buka 44 Slide Portofolio
+          </button>
+          <a href="Portofolio Farhan Luqmanul Hakim.pdf" download class="btn btn-secondary">
+            <i class="fa-solid fa-download"></i> Unduh PDF
+          </a>
+        </div>
+
+        <!-- Key Stats Counters -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-target="3.84">0.00</div>
+            <div class="stat-label">IPK UNPAD (S1)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="10000" data-suffix="+">0</div>
+            <div class="stat-label">Data Spatial Processed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="95.3">0.0</div>
+            <div class="stat-label">Nilai MAGENTA Kujang</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="603">0</div>
+            <div class="stat-label">Skor TOEFL Test</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual / Profile Image Frame -->
+      <div class="hero-visual">
+        <div class="avatar-frame">
+          <img src="assets/pages/page_2.jpg" alt="Farhan Luqmanul Hakim">
+          <div class="avatar-overlay">
+            <div class="avatar-tag">Agroteknologi & Data GIS</div>
+            <div class="avatar-name">Farhan Luqmanul Hakim, S.P.</div>
+          </div>
+        </div>
+
+        <!-- Floating Badges -->
+        <div class="floating-badge floating-badge-1">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <div class="floating-badge-text">
+            <strong>GIS & SWAT+</strong>
+            <span>Hydrological Analyst</span>
+          </div>
+        </div>
+
+        <div class="floating-badge floating-badge-2">
+          <i class="fa-solid fa-plane-up"></i>
+          <div class="floating-badge-text">
+            <strong>Drone Agras T50</strong>
+            <span>Precision Agritech</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Profil & Profiling</span>
+        <h2 class="section-title">Tentang <span>Saya</span></h2>
+        <p class="section-subtitle">Mengintegrasikan sains pertanian presisi, teknologi analisis geospasial, dan kepemimpinan proyek.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3><i class="fa-solid fa-seedling"></i> Visi Keberlanjutan</h3>
+          <p>
+            Saya merupakan lulusan Sarjana Agroteknologi Universitas Padjadjaran (IPK 3.84 / 4.00) dengan fokus pada Teknologi Pengelolaan Tanah & Sumberdaya Lahan. Saya berdedikasi untuk menciptakan solusi pertanian berkelanjutan melalui pemanfaatan data spasial, pemodelan debit sungai, dan aplikasi pupuk presisi.
+          </p>
+          <ul class="about-highlights">
+            <li><i class="fa-solid fa-circle-check"></i> Pengalaman magang industri di PT Pupuk Kujang Cikampek (MAGENTA).</li>
+            <li><i class="fa-solid fa-circle-check"></i> Pengolahan >10.000 data spasial IRPOM & Irigasi Kementan.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Asisten Dosen & Asisten Praktikum Survei Akuisisi Data Drone Matrice 350 RTK.</li>
+          </ul>
+        </div>
+
+        <div class="about-card">
+          <h3><i class="fa-solid fa-graduation-cap"></i> Pendidikan & Akademik</h3>
+          <div style="margin-bottom: 1.5rem;">
+            <h4 style="font-size: 1.15rem; color: var(--text-main); font-weight: 700;">Universitas Padjadjaran (2022 - 2026)</h4>
+            <p style="color: var(--accent-cyan); font-weight: 600; margin-bottom: 0.5rem;">Fakultas Pertanian • Sarjana Agroteknologi (S1)</p>
+            <p style="font-size: 0.95rem; color: var(--text-muted);">Teknologi Pengelolaan Tanah & Sumberdaya Lahan | IPK: 3.84 / 4.00</p>
+          </div>
+
+          <h3><i class="fa-solid fa-award"></i> Penghargaan & Pencapaian Utama</h3>
+          <ul class="about-highlights">
+            <li><i class="fa-solid fa-star" style="color: var(--accent-amber);"></i> Rata-Rata Penilaian MAGENTA PT Pupuk Kujang: <strong>95.3 / 100</strong></li>
+            <li><i class="fa-solid fa-star" style="color: var(--accent-amber);"></i> TOEFL Assessment Score: <strong>603</strong></li>
+            <li><i class="fa-solid fa-star" style="color: var(--accent-amber);"></i> Awardee Best Staff KPSDM BEM KMFP UNPAD</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline Section -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pengalaman Kerja & Proyek</span>
+        <h2 class="section-title">Rekam <span>Jejak Karir</span></h2>
+        <p class="section-subtitle">Pengalaman profesional dalam proyek nasional agriteknologi, pemodelan lingkungan, dan akademik.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1: Pupuk Kujang -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">MAGENTA Agritech & Precision Farming Project</h3>
+                <div class="timeline-org">PT Pupuk Kujang Cikampek</div>
+              </div>
+              <span class="timeline-date">Nilai: 95.3 / 100</span>
+            </div>
+            <p class="timeline-desc">
+              Mengembangkan dan mengimplementasikan rekomendasi pemupukan presisi (Preci-X). Melakukan survei dan mapping orthomosaic, delineasi petakan lahan, estimasi kebutuhan hara N-P-K, serta aplikasi pupuk otomatis menggunakan Drone Agras T50 pada komoditas Padi (Bekasi) dan Jagung (Brebes).
+            </p>
+            <div class="timeline-tags">
+              <span class="tag-pill">Preci-X</span>
+              <span class="tag-pill">Drone Agras T50</span>
+              <span class="tag-pill">Orthomosaic Delineation</span>
+              <span class="tag-pill">Demplot Monitoring</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: Kementan LIP -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Model Builder KML/KMZ to SHP ~10.000 Data</h3>
+                <div class="timeline-org">Kementerian Pertanian (Ditjen LIP)</div>
+              </div>
+              <span class="timeline-date">Proyek Spasial Nasional</span>
+            </div>
+            <p class="timeline-desc">
+              Membangun otomatisasi alur kerja konversi data geospasial menggunakan ModelBuilder ArcGIS untuk memproses >10.000 data titik dan jaringan irigasi perpompaan (IRPOM: 7.764 data), irigasi perpipaan (3.003 data), serta bangunan konservasi air nasional.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag-pill">ArcGIS ModelBuilder</span>
+              <span class="tag-pill">IRPOM (7,764 Data)</span>
+              <span class="tag-pill">Irigasi Perpipaan</span>
+              <span class="tag-pill">Spatial Quality Control</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: Kementan BRMPSDLP SWAT+ -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Pemodelan & Prediksi Debit Sungai SWAT+</h3>
+                <div class="timeline-org">Kementerian Pertanian (BRMPSDLP)</div>
+              </div>
+              <span class="timeline-date">Pemodelan Hidrologi</span>
+            </div>
+            <p class="timeline-desc">
+              Melakukan pemodelan debit air sungai berbasis Soil and Water Assessment Tool Plus (SWAT+) untuk perencanaan air irigasi dan ketahanan pangan nasional. Menganalisis keseimbangan air DAS (Watershed Water Balance), anggaran sedimen, serta proyeksi debit air DAS Mesuji & DAS Cimanuk Hulu.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag-pill">SWAT+</span>
+              <span class="tag-pill">QGIS Integration</span>
+              <span class="tag-pill">HRU Analysis</span>
+              <span class="tag-pill">Sediment & Water Balance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4: Asisten Dosen -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Teaching Assistant & Asisten Proyek</h3>
+                <div class="timeline-org">Fakultas Pertanian Universitas Padjadjaran</div>
+              </div>
+              <span class="timeline-date">Akademik & Survei</span>
+            </div>
+            <p class="timeline-desc">
+              Mengoperasikan instrumen tingkat tinggi (Drone Matrice 350 RTK, Sensor Multispektral, SPAD-502 Chlorophyll Meter, Thermal Infrared) untuk akuisisi data lapangan. Menyusun 6 modul praktikum Evaluasi Kesesuaian Lahan dan GIS untuk ±400 mahasiswa.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag-pill">Drone Matrice 350 RTK</span>
+              <span class="tag-pill">SPAD-502</span>
+              <span class="tag-pill">LecoS Ecology</span>
+              <span class="tag-pill">Modul GIS (~400 Mhs)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Projects Showcase Section -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Galeri Proyek & Portfolio</span>
+        <h2 class="section-title">Karya <span>& Riset Unggulan</span></h2>
+        <p class="section-subtitle">Eksplorasi hasil kerja teknis dalam pemetaan spasial, hidrologi, machine learning, dan manajemen acara.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Semua Proyek</button>
+        <button class="filter-btn" data-filter="agritech">Agritech & GIS</button>
+        <button class="filter-btn" data-filter="hydrology">Hidrologi & Lingkungan</button>
+        <button class="filter-btn" data-filter="leadership">Kepemimpinan & Project</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1: Pupuk Kujang -->
+        <div class="project-card" data-category="agritech">
+          <div class="project-img-container">
+            <img src="assets/pages/page_5.jpg" alt="PT Pupuk Kujang Preci-X">
+            <span class="project-category-badge">Agritech & GIS</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Preci-X Precision Fertilization (PT Pupuk Kujang)</h3>
+            <p class="project-desc">
+              Pemetaan orthomosaic dan delineasi petakan lahan rekomendasi hara N, P, K spesifik lokasi dengan aplikasi Drone Agras T50 pada komoditas Padi dan Jagung.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">Preci-X</span>
+              <span class="tag-pill">Agras T50</span>
+              <span class="tag-pill">Pupuk Kujang</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(5)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 5-6)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Kementan 10,000 Data Converter -->
+        <div class="project-card" data-category="agritech">
+          <div class="project-img-container">
+            <img src="assets/pages/page_8.jpg" alt="ModelBuilder Kementan">
+            <span class="project-category-badge">Agritech & GIS</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">ArcGIS ModelBuilder ~10.000 Data Kementan</h3>
+            <p class="project-desc">
+              Otomatisasi pengolahan spasial konversi KML/KMZ ke SHP untuk 7.764 IRPOM, 3.003 Irigasi Perpipaan, dan 189 Bangunan Konservasi Air dengan Quality Control ketat.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">ArcGIS ModelBuilder</span>
+              <span class="tag-pill">Kementan LIP</span>
+              <span class="tag-pill">QC Layouting</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(8)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 8)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: SWAT+ Hydrological River Discharge -->
+        <div class="project-card" data-category="hydrology">
+          <div class="project-img-container">
+            <img src="assets/pages/page_9.jpg" alt="Pemodelan SWAT+">
+            <span class="project-category-badge">Hidrologi & Lingkungan</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Pemodelan Debit Sungai SWAT+ (DAS Cimanuk & Mesuji)</h3>
+            <p class="project-desc">
+              Analisis SWAT+ terintegrasi QGIS dan HRU (Hydrological Response Unit) untuk prediksi debit aliran sungai, proyeksi neraca air, dan laju erosi DAS Cimanuk Hulu.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">SWAT+</span>
+              <span class="tag-pill">QGIS</span>
+              <span class="tag-pill">BRMPSDLP Kementan</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(9)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 9-11)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: OBIA Gully Erosion Machine Learning -->
+        <div class="project-card" data-category="agritech">
+          <div class="project-img-container">
+            <img src="assets/pages/page_15.jpg" alt="OBIA Gully Erosion">
+            <span class="project-category-badge">Agritech & GIS</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">OBIA Gully Erosion Classification (Machine Learning)</h3>
+            <p class="project-desc">
+              Identifikasi erosi gully menggunakan Object-Based Image Analysis (OBIA) eCognition Trimble dengan algoritma Naive Bayes & Decision Tree Classification.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">eCognition</span>
+              <span class="tag-pill">Naive Bayes</span>
+              <span class="tag-pill">Decision Tree</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(15)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 15-18)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: TETIS 9.1 & HEC-RAS Flood Modeling -->
+        <div class="project-card" data-category="hydrology">
+          <div class="project-img-container">
+            <img src="assets/pages/page_21.jpg" alt="HEC-RAS Flood Modeling">
+            <span class="project-category-badge">Hidrologi & Lingkungan</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">HEC-RAS & TETIS 9.1 Flood Modeling Demak 2024</h3>
+            <p class="project-desc">
+              Pemodelan hidrologi simulasi kecepatan aliran air dan kedalaman genangan banjir Kabupaten Demak 2024 dengan mempertimbangkan neraca air daerah aliran sungai.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">HEC-RAS</span>
+              <span class="tag-pill">TETIS 9.1</span>
+              <span class="tag-pill">Flood Analysis</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(21)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 20-21)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Agisoft & Pix4D Drone Mapping -->
+        <div class="project-card" data-category="agritech">
+          <div class="project-img-container">
+            <img src="assets/pages/page_19.jpg" alt="Drone Data Mapping">
+            <span class="project-category-badge">Agritech & GIS</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Drone Data Mapping Orthomosaic & DEM DTM</h3>
+            <p class="project-desc">
+              Pengolahan fotogrametri udara menggunakan Agisoft Metashape dan Pix4D Capture untuk menghasilkan Orthomosaic.tif beresolusi tinggi dan Digital Elevation Model.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">Agisoft Metashape</span>
+              <span class="tag-pill">Pix4D</span>
+              <span class="tag-pill">Orthomosaic & DEM</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(19)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 19)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7: PERIPI KOMDA JABAR -->
+        <div class="project-card" data-category="leadership">
+          <div class="project-img-container">
+            <img src="assets/pages/page_34.jpg" alt="PERIPI KOMDA JABAR">
+            <span class="project-category-badge">Kepemimpinan & Project</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">PERIPI KOMDA JABAR & Baihaki Awards</h3>
+            <p class="project-desc">
+              Mengelola booth interaktif Seminar Internasional Perhimpunan Pemuliaan Tanaman Indonesia dan merancang kompetisi Esai Tingkat Nasional Prof. Baihaki.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">Project Officer</span>
+              <span class="tag-pill">PERIPI Jabar</span>
+              <span class="tag-pill">National Contest</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(34)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 34-35)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 8: ACTPRO Creative Waste Recycling -->
+        <div class="project-card" data-category="leadership">
+          <div class="project-img-container">
+            <img src="assets/pages/page_40.jpg" alt="ACTPRO Project Officer">
+            <span class="project-category-badge">Kepemimpinan & Project</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">ACTPRO "Creative Waste Recycling" SDN Ciluluk 2</h3>
+            <p class="project-desc">
+              Ketua Pelaksana memimpin 26 panitia dan 65 siswa Sekolah Dasar dalam edukasi daur ulang sampah kreatif dan konservasi lingkungan hidup.
+            </p>
+            <div class="project-tech">
+              <span class="tag-pill">Project Officer</span>
+              <span class="tag-pill">Leader 26 Staff</span>
+              <span class="tag-pill">Waste Recycling</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action" onclick="openPdfModal(40)">
+                <i class="fa-solid fa-eye"></i> Detail Slide (P. 40-41)
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Banner PDF Slide Launcher -->
+      <div class="pdf-banner-card">
+        <div class="pdf-banner-info">
+          <h2><i class="fa-solid fa-book-bookmark" style="color: var(--primary);"></i> Jelajahi 44 Halaman Dokumentasi PDF Asli</h2>
+          <p>
+            Semua sertifikat, alur kerja pemodelan, hasil peta geospasial, dan foto kegiatan asli tersedia dalam modal slider interaktif resolution tinggi.
+          </p>
+          <div class="pdf-banner-actions">
+            <button class="btn btn-primary" onclick="openPdfModal(1)">
+              <i class="fa-solid fa-play"></i> Buka Modal Slide Interactive Viewer
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills Inventory Section -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Keahlian & Penguasaan Tool</span>
+        <h2 class="section-title">Tech <span>Stack & Soft Skills</span></h2>
+        <p class="section-subtitle">Kombinasi kemampuan analisis teknis tingkat lanjut dan manajemen kepemimpinan.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Card 1: GIS & Remote Sensing -->
+        <div class="skill-category-card">
+          <h3><i class="fa-solid fa-map-location-dot"></i> GIS & Remote Sensing</h3>
+          <div class="skill-tags-list">
+            <div class="skill-chip"><i class="fa-solid fa-layer-group"></i> QGIS</div>
+            <div class="skill-chip"><i class="fa-solid fa-globe"></i> ArcGIS / ArcGIS Pro</div>
+            <div class="skill-chip"><i class="fa-solid fa-gears"></i> ModelBuilder ArcGIS</div>
+            <div class="skill-chip"><i class="fa-solid fa-microchip"></i> eCognition Trimble (OBIA)</div>
+            <div class="skill-chip"><i class="fa-solid fa-plane"></i> Agisoft Metashape</div>
+            <div class="skill-chip"><i class="fa-solid fa-camera"></i> Pix4D Capture</div>
+            <div class="skill-chip"><i class="fa-solid fa-chart-area"></i> LecoS Landscape Statistics</div>
+          </div>
+        </div>
+
+        <!-- Card 2: Hydrological & Agritech Tools -->
+        <div class="skill-category-card">
+          <h3><i class="fa-solid fa-droplet"></i> Pemodelan & Agritech</h3>
+          <div class="skill-tags-list">
+            <div class="skill-chip"><i class="fa-solid fa-water"></i> SWAT+ (Soil & Water Assessment)</div>
+            <div class="skill-chip"><i class="fa-solid fa-chart-line"></i> HEC-RAS Flood Simulator</div>
+            <div class="skill-chip"><i class="fa-solid fa-cloud-showers-heavy"></i> TETIS 9.1 Hydrology</div>
+            <div class="skill-chip"><i class="fa-solid fa-drone"></i> Drone Agras T50 (Sprayer)</div>
+            <div class="skill-chip"><i class="fa-solid fa-crosshairs"></i> Drone Matrice 350 RTK</div>
+            <div class="skill-chip"><i class="fa-solid fa-leaf"></i> SPAD-502 Chlorophyll Meter</div>
+            <div class="skill-chip"><i class="fa-solid fa-temperature-three-quarters"></i> Thermal Infrared Sensor</div>
+          </div>
+        </div>
+
+        <!-- Card 3: Soft Skills & Leadership -->
+        <div class="skill-category-card">
+          <h3><i class="fa-solid fa-users-gear"></i> Leadership & Management</h3>
+          <div class="skill-tags-list">
+            <div class="skill-chip"><i class="fa-solid fa-user-tie"></i> Project Management</div>
+            <div class="skill-chip"><i class="fa-solid fa-people-group"></i> Team Building & Leadership</div>
+            <div class="skill-chip"><i class="fa-solid fa-handshake"></i> Negotiation & Communication</div>
+            <div class="skill-chip"><i class="fa-solid fa-clock"></i> Time & Resource Management</div>
+            <div class="skill-chip"><i class="fa-solid fa-bullhorn"></i> Public Speaking</div>
+            <div class="skill-chip"><i class="fa-solid fa-pen-ruler"></i> Canva & Media Design</div>
+            <div class="skill-chip"><i class="fa-solid fa-list-check"></i> Trello & Workflow Control</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sertifikasi & Lisensi</span>
+        <h2 class="section-title">Sertifikat <span>& Assessment</span></h2>
+        <p class="section-subtitle">Bukti kompetensi bahasa, kinerja magang industri, dan kepemimpinan organisasi.</p>
+      </div>
+
+      <div class="certificates-grid">
+        <!-- Cert 1: TOEFL -->
+        <div class="cert-card" onclick="openPdfModal(23)" style="cursor: pointer;">
+          <div class="cert-icon"><i class="fa-solid fa-language"></i></div>
+          <h3 class="cert-title">TOEFL TEST Brighten English</h3>
+          <div class="cert-issuer">Brighten English Assessment</div>
+          <div class="cert-score">Rata-Rata Skor: 603</div>
+        </div>
+
+        <!-- Cert 2: MAGENTA -->
+        <div class="cert-card" onclick="openPdfModal(7)" style="cursor: pointer;">
+          <div class="cert-icon"><i class="fa-solid fa-building-flag"></i></div>
+          <h3 class="cert-title">Magang MAGENTA BUMN</h3>
+          <div class="cert-issuer">PT Pupuk Kujang Cikampek</div>
+          <div class="cert-score">Akumulasi Nilai: 95.3 / 100</div>
+        </div>
+
+        <!-- Cert 3: Leadership BEM -->
+        <div class="cert-card" onclick="openPdfModal(24)" style="cursor: pointer;">
+          <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">Project Officer Protrature & Actpro</h3>
+          <div class="cert-issuer">BEM KMFP Universitas Padjadjaran</div>
+          <div class="cert-score">Emotional Intelligence & Team Building</div>
+        </div>
+
+        <!-- Cert 4: ArcGIS Bootcamp -->
+        <div class="cert-card" onclick="openPdfModal(25)" style="cursor: pointer;">
+          <div class="cert-icon"><i class="fa-solid fa-map-location"></i></div>
+          <h3 class="cert-title">ArcGIS Pro & IP Bootcamp Training</h3>
+          <div class="cert-issuer">IP Bootcamp & Public Speaking PPKS UNPAD</div>
+          <div class="cert-score">Certified Spatial Analysis</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hubungi Saya</span>
+        <h2 class="section-title">Mari <span>Berdiskusi</span></h2>
+        <p class="section-subtitle">Terbuka untuk kolaborasi proyek agriteknologi, pemetaan geospasial, analisis lingkungan, dan kesempatan karir.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info Card -->
+        <div class="contact-info-card">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-details">
+              <h4>Email Official</h4>
+              <a href="mailto:farhanluqman4@gmail.com">farhanluqman4@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="contact-details">
+              <h4>Telepon / WhatsApp</h4>
+              <a href="https://wa.me/6287716431930" target="_blank">+62 877-1643-1930</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div class="contact-details">
+              <h4>Instagram Profile</h4>
+              <a href="https://instagram.com/Farhanluqman_" target="_blank">@Farhanluqman_</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-details">
+              <h4>Lokasi Domisili</h4>
+              <p>Sumedang / Bandung / JABODETABEK, Indonesia</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct WhatsApp Message Form -->
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="sender-name">Nama Lengkap</label>
+            <input type="text" id="sender-name" class="form-control" placeholder="Masukkan nama Anda..." required>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-email">Email / Kontak</label>
+            <input type="email" id="sender-email" class="form-control" placeholder="nama@email.com..." required>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-subject">Subjek Pesan</label>
+            <input type="text" id="sender-subject" class="form-control" placeholder="Topik Diskusi / Kerjasama Proyek..." required>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-message">Pesan Anda</label>
+            <textarea id="sender-message" class="form-control" rows="4" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-brands fa-whatsapp"></i> Kirim Pesan via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- PDF SLIDER MODAL (44 Slide Interactive Viewer) -->
+  <div class="modal-overlay" id="pdf-modal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div class="modal-title">
+          <i class="fa-solid fa-file-pdf" style="color: var(--primary);"></i>
+          <span id="slide-title">Portofolio Farhan Luqmanul Hakim</span>
+        </div>
+        <button class="modal-close-btn" id="modal-close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <button class="slider-nav-btn slider-prev" id="slider-prev" aria-label="Slide Sebelumnya">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        
+        <div class="slide-image-wrapper">
+          <img id="slide-image" src="assets/pages/page_1.jpg" alt="Slide Document">
+        </div>
+
+        <button class="slider-nav-btn slider-next" id="slider-next" aria-label="Slide Selanjutnya">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="modal-footer">
+        <span class="slide-counter" id="slide-counter">Halaman 1 dari 44</span>
+        <div style="display: flex; gap: 0.8rem;">
+          <a href="Portofolio Farhan Luqmanul Hakim.pdf" download class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">
+            <i class="fa-solid fa-download"></i> Unduh PDF Asli
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back To Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://wa.me/6287716431930" target="_blank" class="social-link" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:farhanluqman4@gmail.com" class="social-link" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://instagram.com/Farhanluqman_" target="_blank" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <p>© 2026 Farhan Luqmanul Hakim. Hak Cipta Dilindungi. S1 Agroteknologi Universitas Padjadjaran.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
